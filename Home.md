@@ -30,13 +30,4 @@ fibonacci(n) = fi bonacci(n – 1) + fi bonacci(n – 2)_
 **Ejemplo del codigo en Python:**  
 ![Python](https://github.com/Javier420/Estructura-de-Datos-Examen/blob/master/fibp.png)
   
-   
-# Tema 3
-## Arreglos  
-
-* ### Arreglos unidimensionales  
-
-* ### Arreglos multidimensionales  
-
-
 
