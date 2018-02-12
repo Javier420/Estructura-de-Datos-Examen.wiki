@@ -10,10 +10,10 @@ la referencia al arreglo y el número de la posición del elemento en el arreglo
 se conoce formalmente como el índice o subíndice del elemento_
 
 **Ejemplo del codigo en NetBeans de la tablas de multiplicar :**  
-
+![Tablas de multiplicar en java](https://github.com/Javier420/Estructura-de-Datos-Examen/blob/master/tablasjava.PNG)
 
 **Ejemplo del codigo en Python de la tablas de multiplicar:**  
-
+![Tablas de multiplicar en python](https://github.com/Javier420/Estructura-de-Datos-Examen/blob/master/tblaspy.PNG)
   
 
 
