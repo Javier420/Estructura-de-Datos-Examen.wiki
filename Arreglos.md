@@ -9,10 +9,10 @@ Para hacer referencia a un elemento específi co en un arreglo, debemos especifi
 la referencia al arreglo y el número de la posición del elemento en el arreglo. El número de la posición del elemento
 se conoce formalmente como el índice o subíndice del elemento_
 
-**Ejemplo del codigo en NetBeans de la tabla de multiplicar del 7:**  
+**Ejemplo del codigo en NetBeans de la tablas de multiplicar :**  
 
 
-**Ejemplo del codigo en Python de la tabla de multiplicar del 7:**  
+**Ejemplo del codigo en Python de la tablas de multiplicar:**  
 
   
 
@@ -27,7 +27,8 @@ bidimensionales (los arreglos multidimensionales pueden tener más de dos dimens
 
 **Ejemplo del codigo en NetBeans de la tabla de multiplicar del 8:**  
 
+![Arreglo multidimensional en python](https://github.com/Javier420/Estructura-de-Datos-Examen/blob/master/arraymul.PNG)
 
 **Ejemplo del codigo en Python de la tabla de multiplicar del 8:**  
 
-  
+![Arreglo multidimensional en python](https://github.com/Javier420/Estructura-de-Datos-Examen/blob/master/arraymuljava.PNG)  
