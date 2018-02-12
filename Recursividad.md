@@ -9,7 +9,7 @@ _Factorial. Se considera el factorial de un entero positivo n, escrito como n! (
 ![NetBeans](https://github.com/Javier420/Recursividad-Factorial/blob/master/Captura%202.PNG)
 
 **Ejemplo del codigo en Python:**  
-![Python](https://github.com/Javier420/Recursividad-Factorial/blob/master/Captura3.PNG)
+![Python](https://github.com/Javier420/Estructura-de-Datos-Examen/blob/master/Factpy.JPG)
 
 # Tema 2  
 ## Recursividad en Serie Fibonacci  
